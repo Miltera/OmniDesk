@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1770764064640,
+      "tag": "0000_good_the_renegades",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1770779690891,
+      "tag": "0001_bent_mach_iv",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1770782080446,
+      "tag": "0002_equal_the_executioner",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1770833087971,
+      "tag": "0003_overconfident_captain_stacy",
+      "breakpoints": true
+    }
+  ]
+}
